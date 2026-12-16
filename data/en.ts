@@ -308,10 +308,14 @@ export const experiencesEn: {
     ],
   },
   {
-    role: "IT technician",
-    period: "August to September 2022",
-    summary: "IT equipment maintenance, user support and help with digital tools.",
-    highlights: [],
+    role: "Web developer (internship)",
+    period: "May to September 2022",
+    summary: "Development and maintenance of applications.",
+    highlights: [
+      "REST API integration and optimization of data processing",
+      "Technical documentation and support",
+      "CI/CD pipelines with GitLab and Docker to automate deployment",
+    ],
   },
 ];
 

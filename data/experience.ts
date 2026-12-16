@@ -37,7 +37,7 @@ export const experiences: Experience[] = [
     stack: ["Angular", "React Native", "Go", "WebSockets", "Docker", "PostgreSQL", "OpenAI API", "Sentry", "PostHog"],
   },
   {
-    role: "Développeur fullstack web et mobile",
+    role: "Développeur fullstack web et mobile - Alternance",
     company: "Agence TILD",
     project: "almamater",
     place: "Paris La Défense",
@@ -100,6 +100,30 @@ export const experiences: Experience[] = [
     ],
   },
   {
+    role: "Développeur web - Stage",
+    company: "Orange",
+    place: "Montigny-le-Bretonneux",
+    period: "Mai à septembre 2022",
+    summary: "Développement et maintenance d'applications.",
+    highlights: [
+      "Intégration d'API REST et optimisation des traitements des données",
+      "Rédaction de la documentation technique et support",
+      "Mise en place de pipelines CI/CD avec GitLab et Docker pour l'automatisation du déploiement",
+    ],
+    stack: [
+      "Angular",
+      "Java",
+      "Python",
+      "Spring Boot",
+      "Spring Security",
+      "Docker",
+      "Keycloak",
+      "Maven",
+      "Hibernate",
+      "PostgreSQL",
+    ],
+  },
+  {
     role: "Co-fondateur et développeur fullstack",
     company: "OPENPAY CG",
     project: "openpay",
@@ -128,31 +152,22 @@ export const experiences: Experience[] = [
       "MCP",
     ],
   },
-  {
-    role: "Développeur fullstack Vue.js, Nuxt et Node.js",
-    company: "Association Orient'Ex",
-    project: "orient-ex",
-    url: "https://orient-ex.org",
-    period: "Octobre 2025 à mars 2026",
-    summary:
-      "Plateforme de mentorat connectant mentors et jeunes, avec interfaces dédiées par rôle et prise de rendez-vous.",
-    highlights: [
-      "Interfaces admin, mentor et mentoré, avec messagerie temps réel (Socket.IO)",
-      "Gestion des rendez-vous ponctuels et récurrents",
-      "Authentification, sessions Redis, pipeline CI/CD GitLab et Docker",
-    ],
-    stack: ["Vue.js", "Nuxt", "TypeScript", "Node.js", "Socket.io", "PostgreSQL", "Redis", "Docker"],
-  },
-  {
-    role: "Technicien informatique",
-    company: "Centre Social Pasteur Sablons",
-    place: "Sarcelles",
-    period: "Août à septembre 2022",
-    summary:
-      "Maintenance du parc informatique, support utilisateurs et accompagnement aux usages numériques.",
-    highlights: [],
-    stack: [],
-  },
+  // {
+  //   role: "Développeur fullstack Vue.js, Nuxt et Node.js - Benevolat",
+  //   company: "Association Orient'Ex",
+  //   project: "orient-ex",
+  //   url: "https://orient-ex.org",
+  //   period: "Octobre 2025 à mars 2026",
+  //   summary:
+  //     "Plateforme de mentorat connectant mentors et jeunes, avec interfaces dédiées par rôle et prise de rendez-vous.",
+  //   highlights: [
+  //     "Interfaces admin, mentor et mentoré, avec messagerie temps réel (Socket.IO)",
+  //     "Gestion des rendez-vous ponctuels et récurrents",
+  //     "Authentification, sessions Redis, pipeline CI/CD GitLab et Docker",
+  //   ],
+  //   stack: ["Vue.js", "Nuxt", "TypeScript", "Node.js", "Socket.io", "PostgreSQL", "Redis", "Docker"],
+  // },
+  
 ];
 
 export function getExperiences(lang: Locale = "fr"): Experience[] {
